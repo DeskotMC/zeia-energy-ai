@@ -1,0 +1,35 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Raw data and heavy files (>100MB GitHub limit & client raw telemetry/docs)
+data/raw/*
+!data/raw/.gitkeep
+data/raw/*.csv
+data/raw/*.xlsx
+data/raw/*.xls
+data/raw/*.parquet
+data/raw/*.dwg
+
+# Processed artifacts (regenerable) & temporary uploads
+data/processed/*.parquet
+data/processed/*.csv
+data/uploads/
+
+# Environment & local IDE / OS files
+.env
+.env.local
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

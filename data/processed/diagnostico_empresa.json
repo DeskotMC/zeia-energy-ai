@@ -1,0 +1,522 @@
+{
+  "metadata": {
+    "generado_en": "2026-12-01T05:45:34.370188+00:00",
+    "empresa": "TIENDAS PERUANAS S.A. (Salaverry)",
+    "punto_suministro": "2624580",
+    "proveedor_electrico": "kallpageneracion.com.pe",
+    "periodo_telemetria": {
+      "inicio": "2026-04-01 00:00:00",
+      "fin": "2026-09-30 23:00:00",
+      "dias_analizados": 183.0
+    },
+    "tarifa_aplicada_periodo": "Setiembre 2026",
+    "tipo_cambio_pen_usd": 3.75,
+    "sensores_activos": 17,
+    "sensores_inactivos": 1,
+    "alimentadores_top_level_inferidos": [
+      {
+        "tablero": "TG-TR2 (TF-AA) - HVAC",
+        "sensor": "TG-TR2 (TF-AA)",
+        "rol_inferido": "alimentador_principal_tablero"
+      },
+      {
+        "tablero": "TTA-TR1",
+        "sensor": "Red normal",
+        "rol_inferido": "circuito_independiente"
+      },
+      {
+        "tablero": "Tableros TG-TR1 Iluminación",
+        "sensor": "Llave general TG-TR1",
+        "rol_inferido": "alimentador_principal_tablero"
+      },
+      {
+        "tablero": "Tableros TGE-TR1",
+        "sensor": "Llave General TGE-TR1",
+        "rol_inferido": "alimentador_principal_tablero"
+      }
+    ]
+  },
+  "resumen_ejecutivo": {
+    "titular": "El área de mayor gasto es 'TG-TR2 (TF-AA) - HVAC' (42.2% del consumo). Se identificó un ahorro directo estimado de USD 822.63/mes (S/ 3,084.86/mes | USD 9,871.55/año) mediante control de picos en Hora Punta, eliminación de anomalías nocturnas y compensación reactiva.",
+    "consumo_mensual_promedio_telemetria_kwh": 212258.43,
+    "gasto_mensual_vigente_boleta_usd": 54504.17,
+    "gasto_mensual_vigente_boleta_pen": 204390.64,
+    "costo_marginal_vigente_kwh_usd": 0.18358,
+    "costo_marginal_vigente_kwh_pen": 0.68844,
+    "ahorro_mensual_estimado_usd": 822.63,
+    "ahorro_mensual_estimado_pen": 3084.86,
+    "ahorro_anual_estimado_usd": 9871.55,
+    "ahorro_anual_estimado_pen": 37018.32,
+    "porcentaje_ahorro_sobre_factura_vigente": 1.51
+  },
+  "area_mayor_gasto": {
+    "area_principal": {
+      "area_tablero": "TG-TR2 (TF-AA) - HVAC",
+      "consumo_periodo_kwh": 546656.34,
+      "consumo_mensual_promedio_kwh": 89636.2,
+      "participacion_pct": 42.23,
+      "costo_energia_mensual_estimado_usd": 16455.86,
+      "costo_energia_mensual_estimado_pen": 61709.48,
+      "pico_maximo_kw": 416.94,
+      "factor_potencia_mediano": 0.837,
+      "principales_subcargas": [
+        {
+          "sensor": "Chiller 1",
+          "consumo_mensual_promedio_kwh": 33526.39,
+          "pico_max_kw": 202.09
+        },
+        {
+          "sensor": "Chiller 2",
+          "consumo_mensual_promedio_kwh": 27915.46,
+          "pico_max_kw": 198.23
+        },
+        {
+          "sensor": "TF-BAHS",
+          "consumo_mensual_promedio_kwh": 6824.34,
+          "pico_max_kw": 34.31
+        },
+        {
+          "sensor": "TF-UMAS 1",
+          "consumo_mensual_promedio_kwh": 6196.6,
+          "pico_max_kw": 38.05
+        },
+        {
+          "sensor": "SUBTD TG-TR2 (TF-AA1)",
+          "consumo_mensual_promedio_kwh": 5221.17,
+          "pico_max_kw": 21.25
+        }
+      ]
+    },
+    "ranking_todas_las_areas": [
+      {
+        "area_tablero": "TG-TR2 (TF-AA) - HVAC",
+        "consumo_periodo_kwh": 546656.34,
+        "consumo_mensual_promedio_kwh": 89636.2,
+        "participacion_pct": 42.23,
+        "costo_energia_mensual_estimado_usd": 16455.86,
+        "costo_energia_mensual_estimado_pen": 61709.48,
+        "pico_maximo_kw": 416.94,
+        "factor_potencia_mediano": 0.837,
+        "principales_subcargas": [
+          {
+            "sensor": "Chiller 1",
+            "consumo_mensual_promedio_kwh": 33526.39,
+            "pico_max_kw": 202.09
+          },
+          {
+            "sensor": "Chiller 2",
+            "consumo_mensual_promedio_kwh": 27915.46,
+            "pico_max_kw": 198.23
+          },
+          {
+            "sensor": "TF-BAHS",
+            "consumo_mensual_promedio_kwh": 6824.34,
+            "pico_max_kw": 34.31
+          },
+          {
+            "sensor": "TF-UMAS 1",
+            "consumo_mensual_promedio_kwh": 6196.6,
+            "pico_max_kw": 38.05
+          },
+          {
+            "sensor": "SUBTD TG-TR2 (TF-AA1)",
+            "consumo_mensual_promedio_kwh": 5221.17,
+            "pico_max_kw": 21.25
+          }
+        ]
+      },
+      {
+        "area_tablero": "Tableros TG-TR1 Iluminación",
+        "consumo_periodo_kwh": 386566.43,
+        "consumo_mensual_promedio_kwh": 63385.98,
+        "participacion_pct": 29.86,
+        "costo_energia_mensual_estimado_usd": 11636.71,
+        "costo_energia_mensual_estimado_pen": 43637.68,
+        "pico_maximo_kw": 167.66,
+        "factor_potencia_mediano": 0.999,
+        "principales_subcargas": [
+          {
+            "sensor": "Tablero TD-A1 (Alumbrado Primer Piso)",
+            "consumo_mensual_promedio_kwh": 19576.35,
+            "pico_max_kw": 51.98
+          },
+          {
+            "sensor": "Tablero TD-A2 (Alumbrado Segundo Piso)",
+            "consumo_mensual_promedio_kwh": 19046.68,
+            "pico_max_kw": 46.74
+          },
+          {
+            "sensor": "Tablero TD-A3 (Alumbrado  Tercer Piso)",
+            "consumo_mensual_promedio_kwh": 15170.4,
+            "pico_max_kw": 39.17
+          },
+          {
+            "sensor": "Tablero TD-A4 (Alumbrado Cuarto Piso)",
+            "consumo_mensual_promedio_kwh": 14832.72,
+            "pico_max_kw": 38.26
+          }
+        ]
+      },
+      {
+        "area_tablero": "Tableros TGE-TR1",
+        "consumo_periodo_kwh": 185122.7,
+        "consumo_mensual_promedio_kwh": 30354.9,
+        "participacion_pct": 14.3,
+        "costo_energia_mensual_estimado_usd": 5572.7,
+        "costo_energia_mensual_estimado_pen": 20897.64,
+        "pico_maximo_kw": 111.93,
+        "factor_potencia_mediano": 0.939,
+        "principales_subcargas": [
+          {
+            "sensor": "Tablero TD-FE",
+            "consumo_mensual_promedio_kwh": 6271.58,
+            "pico_max_kw": 65.04
+          }
+        ]
+      },
+      {
+        "area_tablero": "TTA-TR1",
+        "consumo_periodo_kwh": 176136.15,
+        "consumo_mensual_promedio_kwh": 28881.35,
+        "participacion_pct": 13.61,
+        "costo_energia_mensual_estimado_usd": 5302.18,
+        "costo_energia_mensual_estimado_pen": 19883.19,
+        "pico_maximo_kw": 125.03,
+        "factor_potencia_mediano": 0.937,
+        "principales_subcargas": []
+      }
+    ]
+  },
+  "anomalias_detectadas": {
+    "modelo": "Scikit-Learn IsolationForest (por sensor activo, contamination=3%)",
+    "resumen_conteos": {
+      "total_horas_fantasma_nocturno": 851,
+      "total_horas_pico_atipico": 1211,
+      "total_picos_en_hora_punta": 260,
+      "total_caidas_operativas_anormales": 154,
+      "exceso_fantasma_nocturno_top_level_kwh_mes": 1350.58
+    },
+    "top_sensores_consumo_fantasma_nocturno": [
+      {
+        "tablero": "Tableros TG-TR1 Iluminación",
+        "sensor": "Tablero TD-A2 (Alumbrado Segundo Piso)",
+        "es_alimentador_principal": false,
+        "eventos_detectados": 87,
+        "exceso_periodo_kwh": 3107.29,
+        "exceso_mensual_kwh": 509.51,
+        "costo_mensual_desperdicio_usd": 93.54
+      },
+      {
+        "tablero": "Tableros TG-TR1 Iluminación",
+        "sensor": "Llave general TG-TR1",
+        "es_alimentador_principal": true,
+        "eventos_detectados": 47,
+        "exceso_periodo_kwh": 2581.96,
+        "exceso_mensual_kwh": 423.37,
+        "costo_mensual_desperdicio_usd": 77.72
+      },
+      {
+        "tablero": "Tableros TGE-TR1",
+        "sensor": "Llave General TGE-TR1",
+        "es_alimentador_principal": true,
+        "eventos_detectados": 85,
+        "exceso_periodo_kwh": 2410.04,
+        "exceso_mensual_kwh": 395.18,
+        "costo_mensual_desperdicio_usd": 72.55
+      },
+      {
+        "tablero": "TTA-TR1",
+        "sensor": "Red normal",
+        "es_alimentador_principal": true,
+        "eventos_detectados": 84,
+        "exceso_periodo_kwh": 2386.41,
+        "exceso_mensual_kwh": 391.3,
+        "costo_mensual_desperdicio_usd": 71.84
+      },
+      {
+        "tablero": "Tableros TG-TR1 Iluminación",
+        "sensor": "Tablero TD-A3 (Alumbrado  Tercer Piso)",
+        "es_alimentador_principal": false,
+        "eventos_detectados": 78,
+        "exceso_periodo_kwh": 1757.32,
+        "exceso_mensual_kwh": 288.15,
+        "costo_mensual_desperdicio_usd": 52.9
+      },
+      {
+        "tablero": "Tableros TG-TR1 Iluminación",
+        "sensor": "Tablero TD-A4 (Alumbrado Cuarto Piso)",
+        "es_alimentador_principal": false,
+        "eventos_detectados": 82,
+        "exceso_periodo_kwh": 1643.62,
+        "exceso_mensual_kwh": 269.51,
+        "costo_mensual_desperdicio_usd": 49.48
+      }
+    ],
+    "sensores_con_standby_nocturno_cronico": [],
+    "top_picos_atipicos_hora_punta": [
+      {
+        "fecha_hora": "2026-07-25 18:00:00",
+        "tablero": "TG-TR2 (TF-AA) - HVAC",
+        "sensor": "TG-TR2 (TF-AA)",
+        "es_alimentador_principal": true,
+        "potencia_max_observada_kw": 372.71,
+        "potencia_esperada_kw": 263.99,
+        "exceso_kw": 108.72
+      },
+      {
+        "fecha_hora": "2026-05-06 21:00:00",
+        "tablero": "TG-TR2 (TF-AA) - HVAC",
+        "sensor": "Chiller 2",
+        "es_alimentador_principal": false,
+        "potencia_max_observada_kw": 104.42,
+        "potencia_esperada_kw": 0.0,
+        "exceso_kw": 104.42
+      },
+      {
+        "fecha_hora": "2026-05-08 21:00:00",
+        "tablero": "TG-TR2 (TF-AA) - HVAC",
+        "sensor": "Chiller 2",
+        "es_alimentador_principal": false,
+        "potencia_max_observada_kw": 104.29,
+        "potencia_esperada_kw": 0.0,
+        "exceso_kw": 104.29
+      },
+      {
+        "fecha_hora": "2026-05-09 21:00:00",
+        "tablero": "TG-TR2 (TF-AA) - HVAC",
+        "sensor": "Chiller 2",
+        "es_alimentador_principal": false,
+        "potencia_max_observada_kw": 104.18,
+        "potencia_esperada_kw": 0.0,
+        "exceso_kw": 104.18
+      },
+      {
+        "fecha_hora": "2026-05-07 21:00:00",
+        "tablero": "TG-TR2 (TF-AA) - HVAC",
+        "sensor": "Chiller 2",
+        "es_alimentador_principal": false,
+        "potencia_max_observada_kw": 102.58,
+        "potencia_esperada_kw": 0.0,
+        "exceso_kw": 102.58
+      },
+      {
+        "fecha_hora": "2026-07-17 22:00:00",
+        "tablero": "TG-TR2 (TF-AA) - HVAC",
+        "sensor": "TG-TR2 (TF-AA)",
+        "es_alimentador_principal": true,
+        "potencia_max_observada_kw": 120.01,
+        "potencia_esperada_kw": 18.79,
+        "exceso_kw": 101.22
+      },
+      {
+        "fecha_hora": "2026-07-25 21:00:00",
+        "tablero": "TG-TR2 (TF-AA) - HVAC",
+        "sensor": "Chiller 2",
+        "es_alimentador_principal": false,
+        "potencia_max_observada_kw": 101.1,
+        "potencia_esperada_kw": 0.0,
+        "exceso_kw": 101.1
+      },
+      {
+        "fecha_hora": "2026-05-03 21:00:00",
+        "tablero": "TG-TR2 (TF-AA) - HVAC",
+        "sensor": "Chiller 2",
+        "es_alimentador_principal": false,
+        "potencia_max_observada_kw": 101.02,
+        "potencia_esperada_kw": 0.0,
+        "exceso_kw": 101.02
+      }
+    ]
+  },
+  "penalidades_y_calidad_energia": {
+    "penalidad_reactiva_inductiva_mensual_promedio_pen": 1286.27,
+    "penalidad_reactiva_inductiva_mensual_promedio_usd": 343.01,
+    "penalidad_reactiva_acumulada_periodo_pen": 7717.63,
+    "sensores_con_bajo_factor_potencia": [
+      {
+        "tablero": "TG-TR2 (TF-AA) - HVAC",
+        "sensor": "TF-VM",
+        "fp_mediano": 0.157,
+        "promedio_kw": 1.54,
+        "rol_inferido": "submedidor_circuito"
+      },
+      {
+        "tablero": "TG-TR2 (TF-AA) - HVAC",
+        "sensor": "TF-UMAS 1",
+        "fp_mediano": 0.447,
+        "promedio_kw": 8.63,
+        "rol_inferido": "submedidor_circuito"
+      },
+      {
+        "tablero": "Tableros TGE-TR1",
+        "sensor": "Tablero TD-FE",
+        "fp_mediano": 0.474,
+        "promedio_kw": 8.73,
+        "rol_inferido": "submedidor_circuito"
+      },
+      {
+        "tablero": "TG-TR2 (TF-AA) - HVAC",
+        "sensor": "TF-UMAS 2",
+        "fp_mediano": 0.484,
+        "promedio_kw": 7.24,
+        "rol_inferido": "submedidor_circuito"
+      },
+      {
+        "tablero": "TG-TR2 (TF-AA) - HVAC",
+        "sensor": "Chiller 1",
+        "fp_mediano": 0.743,
+        "promedio_kw": 46.67,
+        "rol_inferido": "submedidor_circuito"
+      },
+      {
+        "tablero": "TG-TR2 (TF-AA) - HVAC",
+        "sensor": "Chiller 2",
+        "fp_mediano": 0.763,
+        "promedio_kw": 38.86,
+        "rol_inferido": "submedidor_circuito"
+      }
+    ],
+    "variacion_precio_energia_periodo_pct": 230.45,
+    "potencia_contratada_hp_kw": 686.0,
+    "demanda_coincidente_ultimo_mes_kw": 534.0
+  },
+  "ahorro_estimado": {
+    "total_mensual_usd": 822.63,
+    "total_mensual_pen": 3084.86,
+    "total_anual_usd": 9871.55,
+    "total_anual_pen": 37018.32,
+    "desglose_por_palanca": [
+      {
+        "palanca": "Consumo fantasma nocturno (anomalías IsolationForest)",
+        "base_calculo": "1350.6 kWh/mes evitables × USD 0.1836/kWh",
+        "ahorro_mensual_usd": 247.95,
+        "ahorro_mensual_pen": 929.8,
+        "ahorro_anual_usd": 2975.36
+      },
+      {
+        "palanca": "Recorte de picos atípicos en Hora Punta (Peak Shaving 50% conservador)",
+        "base_calculo": "9.8 kW recortables × USD 23.62/kW-mes (Potencia HP + Peaje Principal + VAD)",
+        "ahorro_mensual_usd": 231.67,
+        "ahorro_mensual_pen": 868.77,
+        "ahorro_anual_usd": 2780.08
+      },
+      {
+        "palanca": "Eliminación de penalidad por exceso de energía reactiva inductiva",
+        "base_calculo": "Promedio facturado en 6 boletas (c/IGV)",
+        "ahorro_mensual_usd": 343.01,
+        "ahorro_mensual_pen": 1286.29,
+        "ahorro_anual_usd": 4116.12
+      }
+    ],
+    "oportunidad_adicional_no_incluida_en_total": {
+      "concepto": "Optimización conservadora (15%) de carga base nocturna crónica en alimentadores con alto standby",
+      "kwh_mensuales_potenciales": 0.0,
+      "ahorro_mensual_potencial_usd": 0.0,
+      "ahorro_anual_potencial_usd": 0.0
+    }
+  },
+  "prediccion_proximos_7_dias": {
+    "modelo": "LightGBM Regressor (recursivo 168h)",
+    "metricas_validacion_7d": {
+      "mae_kwh": 16.92,
+      "rmse_kwh": 24.3,
+      "wmape_pct": 5.76,
+      "mape_pct": 24.1,
+      "r2": 0.9889
+    },
+    "total_7_dias": {
+      "consumo_estimado_kwh": 46945.44,
+      "costo_marginal_estimado_usd": 8618.48,
+      "costo_marginal_estimado_pen": 32319.3,
+      "pico_maximo_hp_esperado_kw": 652.0
+    },
+    "pronostico_diario": [
+      {
+        "fecha": "2026-10-01",
+        "dia_semana": "Jueves",
+        "consumo_estimado_kwh": 7001.66,
+        "demanda_pico_hp_estimada_kw": 640.04,
+        "costo_energia_estimado_usd": 1285.4,
+        "costo_energia_estimado_pen": 4820.25
+      },
+      {
+        "fecha": "2026-10-02",
+        "dia_semana": "Viernes",
+        "consumo_estimado_kwh": 6693.55,
+        "demanda_pico_hp_estimada_kw": 624.77,
+        "costo_energia_estimado_usd": 1228.84,
+        "costo_energia_estimado_pen": 4608.13
+      },
+      {
+        "fecha": "2026-10-03",
+        "dia_semana": "Sábado",
+        "consumo_estimado_kwh": 6658.52,
+        "demanda_pico_hp_estimada_kw": 630.08,
+        "costo_energia_estimado_usd": 1222.4,
+        "costo_energia_estimado_pen": 4584.01
+      },
+      {
+        "fecha": "2026-10-04",
+        "dia_semana": "Domingo",
+        "consumo_estimado_kwh": 6448.99,
+        "demanda_pico_hp_estimada_kw": 628.22,
+        "costo_energia_estimado_usd": 1183.94,
+        "costo_energia_estimado_pen": 4439.77
+      },
+      {
+        "fecha": "2026-10-05",
+        "dia_semana": "Lunes",
+        "consumo_estimado_kwh": 6354.57,
+        "demanda_pico_hp_estimada_kw": 624.73,
+        "costo_energia_estimado_usd": 1166.6,
+        "costo_energia_estimado_pen": 4374.77
+      },
+      {
+        "fecha": "2026-10-06",
+        "dia_semana": "Martes",
+        "consumo_estimado_kwh": 6857.67,
+        "demanda_pico_hp_estimada_kw": 651.66,
+        "costo_energia_estimado_usd": 1258.97,
+        "costo_energia_estimado_pen": 4721.12
+      },
+      {
+        "fecha": "2026-10-07",
+        "dia_semana": "Miércoles",
+        "consumo_estimado_kwh": 6930.48,
+        "demanda_pico_hp_estimada_kw": 652.0,
+        "costo_energia_estimado_usd": 1272.33,
+        "costo_energia_estimado_pen": 4771.24
+      }
+    ]
+  },
+  "recomendaciones_accionables": [
+    {
+      "prioridad": 1,
+      "categoria": "Compensacion_Energia_Reactiva",
+      "titulo": "Instalar o recalibrar banco automático de condensadores",
+      "detalle": "La empresa paga penalidades recurrentes por exceso de energía reactiva inductiva (promedio S/ 1,286.27/mes = USD 343.01/mes c/IGV). Los puntos con menor factor de potencia mediano en telemetría son: TF-VM (FP=0.157), TF-UMAS 1 (FP=0.447), Tablero TD-FE (FP=0.474).",
+      "ahorro_mensual_estimado_usd": 343.01
+    },
+    {
+      "prioridad": 2,
+      "categoria": "Consumo_Fantasma_Nocturno",
+      "titulo": "Automatizar apagado nocturno (00:00–05:59) y auditar encendidos fuera de horario",
+      "detalle": "IsolationForest detectó 851 horas anómalas nocturnas (1,350.6 kWh/mes evitables en alimentadores principales), concentradas en: Tablero TD-A2 (Alumbrado Segundo Piso), Llave general TG-TR1, Llave General TGE-TR1. Corregir estos encendidos atípicos ahorra ~USD 247.95/mes.",
+      "ahorro_mensual_estimado_usd": 247.95
+    },
+    {
+      "prioridad": 3,
+      "categoria": "Gestion_Demanda_Hora_Punta",
+      "titulo": "Implementar recorte de picos (Peak Shaving) entre 18:00 y 22:59",
+      "detalle": "Se detectaron 260 eventos de picos atípicos en Hora Punta. Cada kW de demanda coincidente cuesta USD 23.62/mes (S/ 88.56/mes) entre Potencia HP, Peaje Principal y VAD. Escalonar el arranque de cargas en 'TG-TR2 (TF-AA) - HVAC' para recortar ~9.8 kW genera un ahorro estimado de USD 231.67/mes.",
+      "ahorro_mensual_estimado_usd": 231.67
+    },
+    {
+      "prioridad": 4,
+      "categoria": "Riesgo_Contractual_Tarifario",
+      "titulo": "Revisar cláusula de indexación o renegociar PPA (alza de +230.4% en energía)",
+      "detalle": "El precio unitario de la energía subió 230.4% entre Abril 2026 y Setiembre 2026, llevando el costo marginal vigente a USD 0.1836/kWh (S/ 0.6884/kWh c/IGV). Esta alza duplica el retorno (ROI) de cualquier proyecto de eficiencia energética y justifica evaluar renegociación contractual.",
+      "ahorro_mensual_estimado_usd": null
+    }
+  ]
+}
